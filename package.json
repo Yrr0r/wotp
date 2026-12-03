@@ -3,12 +3,13 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "test": "echo 'noscript, exit.'",
-    "build": "babel src -d lib"
+    "build": "sh ./build.sh"
   },
   "dependencies": {
-    "babel-cli": "^6.26.0",
-    "babel-preset-env": "^1.7.0",
-    "totp-generator": "^0.0.14"
+    "jssha": "^3.3.3",
+    "webpack": "^5.113.0"
+  },
+  "devDependencies": {
+    "webpack-cli": "^7.3.1"
   }
 }

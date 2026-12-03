@@ -1,6 +1,10 @@
 {
   "name": "wotp",
   "compatibility_date": "2026-12-04",
+  "build": {
+    "command": "./build.sh"
+	// build cmd set here, no need to set on cf GUI. 
+  },
   "assets": {
     "directory": "./web"
   }

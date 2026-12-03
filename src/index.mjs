@@ -1,5 +1,5 @@
 
-import totp from 'totp-generator'
+import totp from './totp-generator.js'
 
 console.log(atob('UGFja2VkIGJ5IFlycjByIHVzaW5nIHRvdHAtZ2VuZXJhdG9yLCAyMDIzCg=='));
 
