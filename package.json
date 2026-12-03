@@ -1,9 +1,6 @@
 {
   "name": "wotp",
   "version": "0.0.0",
-  "devDependencies": {
-    "wrangler": "2.6.2"
-  },
   "private": true,
   "scripts": {
     "test": "echo 'noscript, exit.'",
