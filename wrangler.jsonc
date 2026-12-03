@@ -1,8 +1,9 @@
 {
   "name": "wotp",
   "compatibility_date": "2026-12-04",
+  "workers_dev": false,
   "build": {
-    "command": "./build.sh"
+    "command": "bun run build"
 	// build cmd set here, no need to set on cf GUI. 
   },
   "assets": {
