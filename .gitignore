@@ -1,8 +1,5 @@
 # Filename: .gitignore
 
-# ignore bun lock for now
-bun.lock
-
 # OS generated files #
 .DS_Store
 .DS_Store?
